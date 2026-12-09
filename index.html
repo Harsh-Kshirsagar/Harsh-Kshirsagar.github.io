@@ -1,171 +1,484 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Resume | HARSH ARVIND KSHIRSAGAR</title>
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <title>Harsh Arvind Kshirsagar - Resume</title>
+
   <style>
+    * {
+      box-sizing: border-box;
+    }
+
     body {
-      font-family: "Segoe UI", Arial, sans-serif;
-      background-color: #f8f9fa;
-      color: #212529;
-      padding: 20px;
+      margin: 0;
+      padding: 32px 16px;
+      background: #eef2f7;
+      color: #202938;
+      font-family: Arial, Helvetica, sans-serif;
+      line-height: 1.55;
     }
-    .resume-container {
-      background-color: #fff;
-      max-width: 850px;
+
+    .resume {
+      max-width: 900px;
       margin: 0 auto;
-      padding: 40px 50px;
-      box-shadow: 0 0 10px rgba(0,0,0,0.15);
+      padding: 48px 56px;
+      background: #fff;
+      box-shadow: 0 8px 30px rgba(20, 35, 55, 0.10);
     }
+
+    header {
+      text-align: center;
+      padding-bottom: 22px;
+      border-bottom: 2px solid #263b5a;
+    }
+
     h1 {
-      font-size: 1.8rem;
-      font-weight: 700;
-      text-transform: uppercase;
-      color: #0d6efd;
+      margin: 0 0 8px;
+      color: #203653;
+      font-size: 29px;
+      letter-spacing: 1px;
     }
-    .contact-info {
-      font-size: 0.95rem;
-      color: #555;
+
+    .contact {
+      font-size: 13px;
     }
-    .contact-info a {
-      color: #555;
-      text-decoration: none;
+
+    section {
+      margin-top: 26px;
     }
-    .contact-info a:hover {
-      text-decoration: underline;
+
+    h2 {
+      margin: 0 0 14px;
+      padding-bottom: 6px;
+      color: #203653;
+      font-size: 17px;
+      letter-spacing: 1px;
+      border-bottom: 1px solid #b8c5d5;
     }
-    .section-title {
-      font-size: 1.2rem;
-      font-weight: 600;
-      border-bottom: 2px solid #0d6efd;
-      margin-top: 25px;
-      margin-bottom: 10px;
-      padding-bottom: 3px;
-      text-transform: uppercase;
+
+    p {
+      margin: 0;
     }
+
+    .skills {
+      display: grid;
+      grid-template-columns: 190px 1fr;
+      gap: 7px 16px;
+    }
+
+    .skill-label {
+      font-weight: bold;
+    }
+
+    .entry {
+      margin-bottom: 18px;
+    }
+
+    .entry-head {
+      display: flex;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+      font-weight: bold;
+    }
+
+    .entry-subhead {
+      display: flex;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+      font-style: italic;
+      margin: 2px 0 8px;
+    }
+
     ul {
-      list-style-type: disc;
-      padding-left: 20px;
+      margin: 7px 0 0;
+      padding-left: 22px;
     }
-    ul li {
-      margin-bottom: 5px;
+
+    li {
+      margin: 3px 0;
     }
-    table {
-      width: 100%;
-      border-collapse: collapse;
+
+    .education-entry {
+      display: flex;
+      justify-content: space-between;
+      gap: 18px;
+      margin: 10px 0;
     }
-    table th, table td {
-      border: 1px solid #dee2e6;
-      padding: 6px 8px;
-      text-align: left;
-      font-size: 0.95rem;
+
+    .education-entry .right {
+      text-align: right;
     }
-    table th {
-      background-color: #f1f3f5;
-      font-weight: 600;
+
+    /* Responsive design */
+    @media (max-width: 600px) {
+      .resume {
+        padding: 28px 22px;
+      }
+
+      .skills {
+        grid-template-columns: 1fr;
+        gap: 2px;
+      }
+
+      .skill-label {
+        margin-top: 8px;
+      }
+
+      .education-entry {
+        display: block;
+      }
+
+      .education-entry .right {
+        text-align: left;
+      }
     }
+
+    /* Print and PDF styling */
     @media print {
       body {
-        background: none;
+        background: white;
         padding: 0;
       }
-      .resume-container {
+
+      .resume {
         box-shadow: none;
-        margin: 0;
+        max-width: none;
+        padding: 20mm;
       }
     }
   </style>
 </head>
+
 <body>
 
-  <div class="resume-container">
-    <div class="d-flex justify-content-between align-items-center flex-wrap">
-      <h1 class="mb-0">HARSH ARVIND KSHIRSAGAR</h1>
-      <div class="contact-info text-end">
-        <div>📍 Gadhinglaj, Dist: Kolhapur, Maharashtra</div>
-        <div>📞 +91 9529808907</div>
-        <div>✉️ <a href="mailto:kshirsagarharsh412@gmail.com">kshirsagarharsh412@gmail.com</a></div>
-        <div>🔗 <a href="https://www.linkedin.com/in/harsh-kshirsagar" target="_blank">linkedin.com/in/harsh-kshirsagar</a></div>
+  <main class="resume">
+
+    <!-- HEADER -->
+    <header>
+      <h1>HARSH ARVIND KSHIRSAGAR</h1>
+
+      <div class="contact">
+        Gadhinglaj, Dist.: Kolhapur, Maharashtra, India |
+        +91 9529808907 |
+        harsh.linkedin3104@gmail.com |
       </div>
-    </div>
+    </header>
 
-    <div class="section-title">Profile Summary</div>
-    <p>
-      Motivated Computer Science graduate with basic knowledge of AWS cloud services, database management. Familiar with Linux and Windows environments and version control using Git and GitHub. Experience in data management, Excel operations, and lead generation.
-    </p>
+    <!-- PROFILE SUMMARY -->
+    <section>
+      <h2>PROFILE SUMMARY</h2>
 
-    <div class="section-title">Technical Skills</div>
-    <ul>
-      <li><strong>Cloud Computing:</strong> AWS (EC2, S3, RDS, Lambda, IAM, CloudFormation)</li>
-      <li><strong>Database:</strong> MySQL, SQL Server</li>
-      <li><strong>Tools & Platforms:</strong> Git, GitHub</li>
-      <li><strong>Operating Systems:</strong> Windows, Linux</li>
-      <li><strong>Other Skills:</strong> Microsoft Word, Excel, Data Management, File Handling</li>
-    </ul>
+      <p>
+        Computer Science graduate with knowledge of Python, MySQL, and web
+        application development. Developed an employee attendance and
+        incentive tracking system using Python and MySQL to manage employee
+        attendance and incentive records. Have experience using ChatGPT and
+        AI tools for coding, prompt writing, and web application development.
+        Familiar with Git, GitHub, Vercel deployment, AWS services, and
+        Windows/Linux environments. Also have experience in data management
+        and working with Microsoft Excel and Google Sheets.
+      </p>
+    </section>
 
-    <div class="section-title">Project</div>
-    <p><strong>Milk-Nest - Online Milk Products E-Commerce Website</strong></p>
-    <ul>
-      <li>Developed an e-commerce platform for purchasing milk and milk products online.</li>
-      <li>Customers can browse products, add items to cart and place orders.</li>
-      <li>Admin/shop owner can manage products and process orders. Responsive user-friendly interface.</li>
-    </ul>
+    <!-- TECHNICAL SKILLS -->
+    <section>
+      <h2>TECHNICAL SKILLS</h2>
 
-    <div class="section-title">Work / Internship Experience</div>
-    <p><strong>Ahum Softtech Solutions Pvt. Ltd</strong> | <em>August 2025 - Present</em></p>
-    <ul>
-      <li>Managed data in structured formats.</li>
-      <li>Performed data entry operations.</li>
-      <li>Worked with Microsoft Word and Excel for document and data management.</li>
-      <li>Maintained organized digital files.</li>
-    </ul>
+      <div class="skills">
 
-    <p><strong>Pazo Solution</strong> | <em>Feb 2026 - Present</em></p>
-    <ul>
-      <li>Generated business leads from different Platforms.</li>
-      <li>Collected and organized potential client data.</li>
-      <li>Supported digital marketing and outreach activities.</li>
-    </ul>
+        <div class="skill-label">Programming:</div>
+        <div>Python&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Python</div>
 
-    <div class="section-title">Education</div>
-    <table class="table table-bordered">
-      <thead>
-        <tr>
-          <th>Qualification</th>
-          <th>Institution / Board</th>
-          <th>Year</th>
-          <th>Percentage</th>
-        </tr>
-      </thead>
-      <tbody>
-        <tr>
-          <td>BCS - Bachelor of Computer Science</td>
-          <td>Shivaji University</td>
-          <td>2025</td>
-          <td>83.44%</td>
-        </tr>
-        <tr>
-          <td>HSC - Higher Secondary Certificate (12th)</td>
-          <td>R.K. Junior College</td>
-          <td>2022</td>
-          <td>65.67%</td>
-        </tr>
-        <tr>
-          <td>SSC - Secondary School Certificate (10th)</td>
-          <td>V.D. Shinde High School</td>
-          <td>2020</td>
-          <td>88.00%</td>
-        </tr>
-      </tbody>
-    </table>
+        <div class="skill-label">Cloud Computing</div>
+        <div>AWS (EC2, S3, RDS, Lambda, IAM)</div>
 
-    <div class="section-title">Certification</div>
-    <ul>
-      <li>Completed basic Course of Amazon Web Services (AWS)</li>
-    </ul>
-  </div>
+        <div class="skill-label">Databases</div>
+        <div>MySQL, SQL Server</div>
+
+        <div class="skill-label">AI &amp; Prompting</div>
+        <div>
+          Prompt Writing, AI-Assisted Coding, ChatGPT,
+          AI-Assisted Web Application Development
+        </div>
+
+        <div class="skill-label">Tools &amp; Platforms</div>
+        <div>Git, GitHub, Vercel</div>
+
+        <div class="skill-label">Operating Systems</div>
+        <div>Windows, Linux</div>
+
+        <div class="skill-label">Core Competencies</div>
+        <div>
+          Microsoft Word, Microsoft Excel, Structured Data Management,
+          Attendance Tracking, File Handling, Google Sheet
+        </div>
+
+      </div>
+    </section>
+
+    <!-- WORK EXPERIENCE -->
+    <section>
+      <h2>WORK &amp; INTERNSHIP EXPERIENCE</h2>
+
+      <div class="entry">
+
+        <div class="entry-head">
+          <span>Pazo Solution</span>
+          <span>February 2026 – Present</span>
+        </div>
+
+        <div class="entry-subhead">
+          <span>Intern</span>
+          <span>Gadhinglaj, MH</span>
+        </div>
+
+        <ul>
+          <li>
+            Analyze job descriptions and role requirements to align
+            applications, resumes, and professional profiles with targeted
+            positions.
+          </li>
+
+          <li>
+            Apply for relevant jobs, and support clients throughout their
+            job search journey.
+          </li>
+
+          <li>
+            Collect, clean, and organize client data to help support the
+            process.
+          </li>
+
+          <li>
+            Handle and support clients focused on getting maximum amount
+            of positive results.
+          </li>
+        </ul>
+
+      </div>
+
+      <div class="entry">
+
+        <div class="entry-head">
+          <span>Ahum Softtech Solutions Pvt. Ltd.</span>
+          <span>August 2025 – January 2026</span>
+        </div>
+
+        <div class="entry-subhead">
+          <span>Data Entry &amp; Data Management Associate</span>
+          <span>Gadhinglaj, MH</span>
+        </div>
+
+        <ul>
+          <li>
+            Organize and manage company data accurately in digital formats.
+          </li>
+
+          <li>
+            Perform careful data entry into company systems to keep records
+            up to date.
+          </li>
+
+          <li>
+            Use Microsoft Word and Excel to process documents and manage
+            information.
+          </li>
+
+          <li>
+            Keep digital files secure, organized, and easy to find on local
+            and shared networks.
+          </li>
+        </ul>
+
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section>
+      <h2>PROJECTS</h2>
+
+      <div class="entry">
+
+        <div class="entry-head">
+          <span>Employee Attendance Tracking System</span>
+        </div>
+
+        <ul>
+          <li>
+            Created a system to manage and track employee attendance in
+            one place.
+          </li>
+
+          <li>
+            Added features to maintain employee attendance records and
+            track employee incentives.
+          </li>
+
+          <li>
+            Used Python to develop the application and MySQL to store and
+            manage data.
+          </li>
+
+          <li>
+            Used ChatGPT and AI prompt writing to help with coding and
+            web application development.
+          </li>
+
+          <li>
+            Used Git and GitHub to manage and update project code.
+          </li>
+
+          <li>
+            Deployed the application using Vercel.
+          </li>
+        </ul>
+
+      </div>
+
+      <div class="entry">
+
+        <div class="entry-head">
+          <span>PAZO Solution Pvt. Ltd. – Demo Website</span>
+          <span>AI-Assisted Project</span>
+        </div>
+
+        <ul>
+          <li>
+            Built and launched a working demo website for PAZO Solution
+            using AI tools and prompt engineering.
+          </li>
+
+          <li>
+            Used clear AI prompts to quickly generate code, design layouts,
+            and create a responsive website.
+          </li>
+
+          <li>
+            Used Replit to run the project live and test the website during
+            development.
+          </li>
+        </ul>
+
+      </div>
+
+      <div class="entry">
+
+        <div class="entry-head">
+          <span>
+            Milk-Nest – Online Milk Products E-Commerce Platform
+          </span>
+          <span>Academic Portfolio</span>
+        </div>
+
+        <ul>
+          <li>
+            Built a responsive e-commerce website that makes it easy to
+            buy milk products online.
+          </li>
+
+          <li>
+            Created features for customers to browse items, add them to a
+            cart, and securely place orders.
+          </li>
+
+          <li>
+            Designed an admin dashboard so shop owners can easily manage
+            their inventory, update products, and track orders.
+          </li>
+
+          <li>
+            Ensured the website looks good and works smoothly on both mobile
+            phones and desktop computers.
+          </li>
+        </ul>
+
+      </div>
+    </section>
+
+    <!-- EDUCATION -->
+    <section>
+      <h2>EDUCATION</h2>
+
+      <div class="education-entry">
+
+        <div>
+          <strong>Shivaji University (Dr. Ghali College)</strong>
+          <br>
+          Master of Computer Science (MSC-CS)
+        </div>
+
+        <div class="right">
+          Graduation: Pursuing
+          <br>
+          Score:
+        </div>
+
+      </div>
+
+      <div class="education-entry">
+
+        <div>
+          <strong>Shivaji University (Shivraj College)</strong>
+          <br>
+          Bachelor of Computer Science (BCS)
+        </div>
+
+        <div class="right">
+          Graduation: 2025
+          <br>
+          Score: 83.44%
+        </div>
+
+      </div>
+
+      <div class="education-entry">
+
+        <div>
+          <strong>R.K. Junior College</strong>
+          <br>
+          Higher Secondary Certificate (HSC - 12th)
+        </div>
+
+        <div class="right">
+          Completed: 2022
+          <br>
+          Score: 65.67%
+        </div>
+
+      </div>
+
+      <div class="education-entry">
+
+        <div>
+          <strong>V.D. Shinde High School</strong>
+          <br>
+          Secondary School Certificate (SSC - 10th)
+        </div>
+
+        <div class="right">
+          Completed: 2020
+          <br>
+          Score: 88.00%
+        </div>
+
+      </div>
+    </section>
+
+    <!-- PROFESSIONAL CERTIFICATIONS -->
+    <section>
+      <h2>PROFESSIONAL CERTIFICATIONS</h2>
+
+      <p>
+        Amazon Web Services (AWS) – Completed Foundational/Basic AWS Cloud
+        Course Training.
+      </p>
+    </section>
+
+  </main>
 
 </body>
 </html>
